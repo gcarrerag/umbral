@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>umbral. · de umbral a destino</title>
+<meta name="theme-color" content="#FAF5EF">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="umbral.">
+<meta property="og:title" content="umbral. · de umbral a destino">
+<meta property="og:description" content="Tesis de grado, Licenciatura en Diseño, Universidad Torcuato Di Tella. Isabella Abitboul, Catalina Bernardini y Priscila Duhalde.">
+<meta property="og:url" content="https://gcarrerag.github.io/umbral/">
+<meta property="og:image" content="https://gcarrerag.github.io/umbral/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="umbral. de umbral a destino: el logo sobre renders del parque y la terminal de cruceros">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="umbral. · de umbral a destino">
+<meta name="twitter:description" content="Tesis de grado, Licenciatura en Diseño, Universidad Torcuato Di Tella.">
+<meta name="twitter:image" content="https://gcarrerag.github.io/umbral/img/og-image.jpg">
+<meta name="claude:search" content="Sitio de presentación de una tesis de diseño sobre una terminal de cruceros convertida en parque costero. Se recorre haciendo scroll: la entrada es un zoom al logo, y siguen capítulos con mapa, hojas de calcar que se levantan sobre imágenes y una galería horizontal. Estética editorial sobria, tonos crema, tierra, salvia y oliva. Parecido a un portfolio de arquitectura o a un sitio scrollytelling.">
+<meta name="description" content="UMBRAL, tesis de Isabella Abitboul, Catalina Bernardini y Priscila Duhalde. Frente costero de Puerto Nuevo, Buenos Aires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<noscript><style>.rv,.rvi{opacity:1!important;transform:none!important;clip-path:none!important}.rvi>img{transform:none!important}</style></noscript>
+</head>
+<body>
+<div id="lente" aria-hidden="true"><div class="lente-c"><img data-k="0" src="img/capa-terminal-lente.webp" alt=""><img data-k="2" src="img/capa-gastronomia-lente.webp" alt=""><img data-k="3" src="img/capa-sombras-lente.webp" alt=""></div></div>
+<div id="cursor" aria-hidden="true"></div>
+<div id="barra" aria-hidden="true"></div>
+<nav id="nav" aria-label="Capítulos"></nav>
+
+<!-- el logo se dibuja una sola vez y se reutiliza con <use> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="logo-p" fill-rule="evenodd" d="M96.9 442.6C96.7 442.4 92.4 441.7 87.5 441.1C52.5 436.9 27.5 420.7 13.6 393.2C10.5 387.1 5.3 372.0 4.4 366.5C4.1 364.5 3.6 361.8 3.4 360.6C3.2 359.5 2.7 356.2 2.4 353.5C2.1 350.8 1.6 347.4 1.2 346.0C0.9 344.6 0.4 293.2 0.3 231.7L-0.1 120.0L43.0 120.2L86.0 120.5L86.3 218.5C86.5 272.4 86.9 317.9 87.2 319.5C87.5 321.1 88.1 324.8 88.5 327.5C89.6 335.2 94.6 350.0 97.8 355.0C104.0 364.6 113.9 371.3 125.8 373.9C133.2 375.5 153.2 375.2 161.5 373.5C176.5 370.4 189.9 361.0 196.8 348.9C198.4 345.9 201.0 339.7 202.5 335.0C208.2 316.6 208.2 316.6 208.7 214.2L209.1 120.0L252.1 120.0L295.0 120.0L295.0 277.5L295.0 435.0L254.0 435.0L213.0 435.0L213.0 413.0C213.0 400.5 212.6 391.0 212.1 391.0C211.6 391.0 210.1 392.9 208.7 395.2C204.5 402.4 193.6 414.4 186.4 419.8C172.5 430.3 152.7 438.4 133.8 441.4C125.2 442.8 98.0 443.7 96.9 442.6ZM971.5 442.0C969.3 441.6 964.9 441.0 961.7 440.6C948.1 439.2 928.1 432.7 916.8 426.0C907.5 420.4 897.5 410.8 892.0 402.1C889.5 398.2 887.2 395.0 886.8 395.0C886.3 395.0 886.0 404.0 886.0 415.0L886.0 435.0L845.0 435.0L804.0 435.0L804.0 217.5L804.0 0.0L847.5 0.0L891.0 0.0L891.0 79.2L891.1 158.5L893.8 155.0C899.1 148.1 909.6 137.7 915.7 133.4C919.0 130.9 925.6 127.2 930.2 125.1C975.4 104.1 1025.2 107.7 1061.5 134.7C1093.5 158.5 1114.4 198.7 1120.2 247.5C1121.4 257.4 1121.5 251.9 1121.8 189.2L1122.0 120.0L1163.0 120.0L1204.0 120.0L1204.2 149.8L1204.5 179.5L1209.3 170.5C1224.7 141.6 1253.3 120.2 1285.5 113.5C1295.1 111.5 1312.6 111.3 1319.5 113.2L1324.5 114.5L1324.8 134.2L1325.0 153.8L1330.8 148.3C1350.1 129.8 1377.7 118.6 1417.0 113.4C1431.7 111.4 1463.2 111.2 1479.0 112.9C1518.2 117.2 1539.9 124.4 1558.8 139.6C1571.6 149.8 1579.4 161.3 1584.2 177.2C1586.4 184.5 1586.4 184.8 1587.1 290.0C1587.5 362.1 1588.1 398.0 1588.9 403.5C1590.4 414.1 1593.6 426.6 1595.9 431.2L1597.7 435.0L1553.9 435.0L1510.1 435.0L1508.1 428.6C1506.5 423.4 1504.0 409.6 1504.0 405.9C1504.0 405.4 1500.5 407.9 1496.2 411.6C1481.1 424.5 1466.7 431.7 1445.3 437.1C1430.7 440.8 1421.3 442.0 1403.0 442.7C1389.9 443.2 1385.4 442.9 1368.5 440.4C1360.5 439.2 1348.6 435.4 1340.1 431.5C1316.0 420.0 1301.9 404.0 1294.3 379.3C1291.8 371.0 1291.6 369.4 1291.6 349.5C1291.5 330.4 1291.7 327.8 1293.8 320.5C1296.9 309.8 1301.0 301.7 1307.6 293.4C1327.8 267.9 1359.7 256.8 1436.4 248.5C1463.0 245.6 1478.6 241.6 1488.8 235.0C1493.6 232.0 1495.3 230.1 1497.5 225.6C1500.1 220.3 1500.2 219.4 1499.8 209.2C1499.4 199.5 1499.0 197.8 1496.1 192.0C1492.0 183.8 1488.3 180.0 1480.8 176.0C1472.7 171.6 1461.6 169.8 1444.5 169.8C1423.3 169.8 1410.2 174.0 1400.3 183.8C1394.9 189.3 1389.6 200.4 1387.9 209.8L1386.7 217.0L1343.5 217.0L1300.3 217.0L1300.8 211.8C1301.0 208.9 1301.8 203.6 1302.5 200.0C1303.3 196.5 1303.6 193.1 1303.3 192.6C1302.3 191.0 1276.2 192.7 1267.6 194.9C1242.2 201.6 1223.3 219.6 1215.2 245.0C1208.9 264.7 1208.0 278.8 1208.0 365.2L1208.0 435.0L1165.0 435.0L1122.0 435.0L1121.9 365.8C1121.8 327.6 1121.4 298.7 1121.0 301.5C1120.5 304.2 1119.7 310.3 1119.0 315.0C1115.3 342.7 1103.5 372.6 1088.3 393.0C1073.2 413.2 1051.1 429.4 1028.0 437.0C1012.8 442.1 984.8 444.6 971.5 442.0ZM1810.0 439.4C1786.6 434.9 1768.2 418.3 1762.5 396.5C1760.7 389.5 1760.5 375.2 1762.0 368.0C1765.4 352.3 1777.7 336.7 1792.0 329.6C1825.4 313.2 1863.9 329.5 1874.6 364.7C1884.0 395.5 1866.3 427.9 1835.0 437.4C1829.5 439.1 1814.7 440.3 1810.0 439.4ZM312.0 436.5C312.0 435.7 311.3 435.0 310.5 435.0C309.2 435.0 309.0 416.8 309.0 277.5L309.0 120.0L349.5 120.0L390.0 120.0L390.0 141.5C390.0 153.3 390.3 163.0 390.8 163.0C391.2 162.9 393.5 160.2 396.0 156.9C402.7 147.8 417.6 134.2 427.4 128.1C445.5 116.9 464.6 111.8 488.5 111.8C530.4 111.8 562.1 128.0 576.3 156.8C578.0 160.2 579.7 163.0 580.0 163.0C580.4 163.0 582.2 160.9 584.1 158.3C589.1 151.2 602.6 138.3 611.6 131.8C632.0 117.2 650.2 111.6 677.0 111.7C701.0 111.8 719.8 115.6 737.0 123.6C760.1 134.5 775.0 152.0 784.0 178.8C790.0 196.8 790.0 197.7 790.0 321.1C790.0 382.9 789.7 434.5 789.4 435.8L788.8 438.0L550.4 438.0C339.2 438.0 312.0 437.8 312.0 436.5ZM1602.0 217.5L1602.0 0.0L1645.0 0.0L1688.0 0.0L1688.0 217.5L1688.0 435.0L1645.0 435.0L1602.0 435.0L1602.0 217.5ZM1454.3 383.1C1465.3 380.2 1473.4 375.6 1481.6 367.5C1489.7 359.5 1495.0 349.9 1497.6 338.5C1499.4 330.7 1500.9 281.5 1499.4 282.1C1498.9 282.3 1495.6 284.0 1492.1 285.8C1484.3 289.9 1470.4 293.1 1446.5 296.5C1412.2 301.3 1399.3 305.8 1388.4 316.6C1378.9 326.0 1375.3 338.7 1377.9 353.5C1381.9 376.4 1399.8 386.6 1434.0 385.5C1442.2 385.2 1449.2 384.4 1454.3 383.1ZM977.0 376.8C985.3 375.3 997.6 369.0 1004.8 362.5C1018.9 349.6 1028.1 331.5 1032.7 307.0C1035.4 292.2 1035.2 261.2 1032.2 246.1C1025.8 214.2 1012.3 194.2 989.3 182.6C980.5 178.2 972.1 176.7 958.5 177.2C944.4 177.8 937.2 179.8 926.4 186.6C904.0 200.5 890.7 227.7 888.2 265.2C884.6 316.5 901.1 356.8 931.7 371.9C944.6 378.3 959.8 380.0 977.0 376.8ZM505.8 289.8C505.4 224.2 505.4 222.3 503.2 214.7C498.8 199.0 492.7 190.9 480.5 184.9C465.9 177.8 444.0 178.4 428.1 186.4C413.4 193.9 402.5 208.9 397.5 228.5C395.9 234.7 395.6 242.0 395.3 294.9C395.1 327.5 395.1 354.8 395.4 355.6C395.9 356.8 404.9 357.0 451.0 357.0L506.1 357.0L505.8 289.8ZM703.8 303.5C704.2 219.6 702.7 208.1 688.9 193.5C679.9 184.0 669.0 180.0 651.9 180.0C639.3 180.0 633.0 181.2 624.3 185.5C611.7 191.7 603.3 202.0 598.1 217.7C593.5 231.5 593.0 239.6 593.0 300.8L593.0 357.0L648.2 356.8L703.5 356.5L703.8 303.5Z"/>
+    <clipPath id="puertas"><path d="M505.8 289.8C505.4 224.2 505.4 222.3 503.2 214.7C498.8 199.0 492.7 190.9 480.5 184.9C465.9 177.8 444.0 178.4 428.1 186.4C413.4 193.9 402.5 208.9 397.5 228.5C395.9 234.7 395.6 242.0 395.3 294.9C395.1 327.5 395.1 354.8 395.4 355.6C395.9 356.8 404.9 357.0 451.0 357.0L506.1 357.0L505.8 289.8Z M703.8 303.5C704.2 219.6 702.7 208.1 688.9 193.5C679.9 184.0 669.0 180.0 651.9 180.0C639.3 180.0 633.0 181.2 624.3 185.5C611.7 191.7 603.3 202.0 598.1 217.7C593.5 231.5 593.0 239.6 593.0 300.8L593.0 357.0L648.2 356.8L703.5 356.5L703.8 303.5Z"/></clipPath>
+  </defs>
+</svg>
+
+<main>
+<h1 class="sr">UMBRAL. De umbral a destino. Tesis de Isabella Abitboul, Catalina Bernardini y Priscila Duhalde</h1>
+
+<!-- PUERTA -->
+<section id="puerta" data-stops="0,1">
+  <div class="fijo">
+    <div class="foto"><img src="img/aereo-1.webp" alt="Vista aérea de UMBRAL: la terminal con cubierta verde y el parque junto al río" fetchpriority="high" decoding="async"></div>
+    <div class="velo"></div>
+    <svg id="gate" aria-hidden="true">
+      <g id="cam"><path fill="#FAF5EF" fill-rule="evenodd" d="M-9000 -9000H11000V9000H-9000Z M505.8 289.8C505.4 224.2 505.4 222.3 503.2 214.7C498.8 199.0 492.7 190.9 480.5 184.9C465.9 177.8 444.0 178.4 428.1 186.4C413.4 193.9 402.5 208.9 397.5 228.5C395.9 234.7 395.6 242.0 395.3 294.9C395.1 327.5 395.1 354.8 395.4 355.6C395.9 356.8 404.9 357.0 451.0 357.0L506.1 357.0L505.8 289.8Z M703.8 303.5C704.2 219.6 702.7 208.1 688.9 193.5C679.9 184.0 669.0 180.0 651.9 180.0C639.3 180.0 633.0 181.2 624.3 185.5C611.7 191.7 603.3 202.0 598.1 217.7C593.5 231.5 593.0 239.6 593.0 300.8L593.0 357.0L648.2 356.8L703.5 356.5L703.8 303.5Z"/></g>
+    </svg>
+    <div class="flotantes" id="flotantes" aria-hidden="true">
+      <div class="fl" style="left:13%;top:11%;width:21%" data-z="1.2"><div class="caja"><img src="img/borde-1.webp" alt="" decoding="async"></div></div>
+      <div class="fl" style="left:62%;top:12%;width:20%" data-z=".7"><div class="caja"><img src="img/arbolera.webp" alt="" decoding="async"></div></div>
+      <div class="fl" style="left:-2%;top:61%;width:18%" data-z="1.5"><div class="caja"><img src="img/acceso-1.webp" alt="" decoding="async"></div></div>
+      <div class="fl" style="left:84%;top:63%;width:17%" data-z=".9"><div class="caja"><img src="img/cafeteria.webp" alt="" decoding="async"></div></div>
+      <div class="fl" style="left:41%;top:73%;width:19%" data-z="1.1"><div class="caja"><img src="img/contexto.webp" alt="" decoding="async"></div></div>
+    </div>
+    <svg id="gateLogo" aria-hidden="true">
+      <g id="camLogo"><use href="#logo-p" fill="#16130F"/></g>
+    </svg>
+    <div class="marco" id="marco">
+      <p class="tl">Tesis de grado<br>Licenciatura en Diseño</p>
+      <p class="mtr">Universidad<br>Torcuato Di Tella</p>
+      <p class="lema" id="lema">de umbral a destino</p>
+      <p class="bl">Isabella Abitboul<br>Catalina Bernardini<br>Priscila Duhalde</p>
+      <p class="br">Puerto Nuevo, Retiro<br>Buenos Aires</p>
+    </div>
+    <div class="llegada" id="llegada"></div>
+  </div>
+</section>
+
+<!-- 01 · PROPUESTA -->
+<section id="propuesta" data-nav="Propuesta" data-stops="0,.55,1">
+  <div class="fijo">
+    <p class="num"><b>01</b>Propuesta</p>
+    <p class="frase" id="frase">UMBRAL propone trasladar la terminal de cruceros de Puerto Nuevo, en Retiro, y convertirla en una puerta de entrada a Buenos Aires.</p>
+    <div class="pie">
+      <span class="vl"></span>
+      <p class="a">de umbral a destino</p>
+      <p class="txt b">Transformando el frente costero en una interfaz espacial, visual y experiencial que conecta el puerto, el río y la ciudad. A través de un ecosistema de paisaje, recorridos y espacios públicos, genera nuevas áreas de encuentro y permanencia para turistas y ciudadanos, fortaleciendo el vínculo entre Buenos Aires y el Río de la Plata.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 · CONTEXTO PORTUARIO -->
+<section id="contexto" data-nav="Contexto portuario" data-paso="0">
+  <div class="mapaF">
+    <!-- Pon tu vídeo en video/contexto.mp4: se reproduce en bucle a todo el ancho. Si no existe, se usa el mapa animado de abajo. -->
+    <div class="ctx-marco" id="ctxMarco"><video id="ctxVideo" class="ctx-video" muted playsinline preload="auto" aria-hidden="true"><source src="video/contexto.mp4" type="video/mp4"></video>
+    <!-- con vídeo: dos textos fijos en pantalla mientras el vídeo se mueve con la página -->
+  <div class="ctx-fijos">
+    <div class="cf cf-a"><div class="cf-bg"></div><div class="cf-in"><h2>Contexto portuario</h2><p>El aumento del tamaño de los cruceros llevó a que amarraran en dársenas destinadas a la carga. Allí, la llegada de pasajeros se superpone con la logística de carga del puerto, generando congestión y dejando a los visitantes sin un espacio pensado para recibirlos. <b>UMBRAL</b> propone reubicar la terminal, independizando la actividad turística de la logística portuaria.</p></div></div>
+    <div class="cf cf-b"><div class="cf-bg"></div><div class="cf-in"><svg viewBox="0 0 1877 443" aria-label="umbral." role="img"><use href="#logo-p" fill="#16130F"/></svg><p>propone trasladar la terminal de cruceros de Puerto Nuevo, en Retiro, y convertirla en una puerta de entrada a Buenos Aires.</p></div></div>
+    </div>
+    </div>
+    <div class="lienzo"><img src="img/mapa.webp" alt="Mapa de Puerto Nuevo y Retiro con la terminal de cruceros actual y la nueva ubicación propuesta" loading="lazy" decoding="async"><span class="anillo actual"></span><span class="anillo nueva"></span></div>
+    <p class="num"><b>02</b>Contexto portuario</p>
+  </div>
+  <div class="pasos">
+    <div class="paso" data-paso="1"><div class="tarjeta">
+      <p class="t2">contexto portuario<i class="pt"></i></p>
+      <p class="txt">El aumento del tamaño de los cruceros llevó a que algunos buques amarraran en dársenas destinadas a la carga. Allí, el movimiento de pasajeros se superpone con las operaciones de importación y exportación, generando congestión y dejando a los visitantes sin un espacio pensado para recibirlos.</p>
+    </div></div>
+    <div class="paso" data-paso="2"><div class="tarjeta">
+      <p class="t4">UMBRAL propone reubicar la terminal en un sector capaz de recibir cruceros de distintos tamaños, independizando la actividad turística de la logística portuaria.</p>
+    </div></div>
+  </div>
+</section>
+
+<!-- 03 · PROBLEMÁTICA -->
+<section id="problema" data-nav="Problemática" data-stops="0,.5,1">
+  <div class="fijo">
+    <p class="num"><b>03</b>Qué problemática abordamos</p>
+    <div class="enun">
+      <p class="t3 rv">La configuración actual de las infraestructuras portuarias genera una desconexión física entre Buenos Aires y el Río de la Plata.</p>
+      <p class="txt rv" style="--d:.12s">La falta de accesibilidad peatonal al frente costero restringe su potencial como espacio público de encuentro, permanencia e integración entre el puerto, el río y la ciudad.</p>
+    </div>
+    <div class="conste" aria-label="Constelación: ciudad, puerto y río, primero separados y después unidos">
+      <svg viewBox="0 0 1360 380" preserveAspectRatio="xMidYMid meet">
+        <path class="lc" d="M190 290 L680 110"/>
+        <path class="lc" d="M680 110 L1170 300"/>
+        <g class="pc"><circle cx="190" cy="290" r="17"/><text x="190" y="355" text-anchor="middle">ciudad</text></g>
+        <g class="pc"><circle cx="680" cy="110" r="17"/><text x="680" y="60" text-anchor="middle">puerto</text></g>
+        <g class="pc"><circle cx="1170" cy="300" r="17"/><text x="1170" y="365" text-anchor="middle">río</text></g>
+      </svg>
+    </div>
+    <p class="ley"><span>Desconexión física.</span><span>Generar una conexión entre puerto, río y ciudad.</span></p>
+  </div>
+</section>
+
+<!-- 04 · PUERTO, RÍO Y CIUDAD -->
+<section id="ecosistema" data-nav="Puerto, río y ciudad" data-stops="0,.2,.38,.54,.67,.8,.96">
+  <div class="fijo" id="ecoStage">
+    <p class="num"><b>04</b>Puerto, río y ciudad</p>
+    <p class="eco-t t3" id="ecoT">Un espacio donde el paisaje, la arquitectura y la naturaleza se integran para invitar a detenerse, contemplar y compartir<i class="pt"></i></p>
+    <!-- 1 · el render; 2 · su dibujo; 3 · la maqueta -->
+    <div class="eco-vista" id="ecoVista">
+      <img class="e-render" id="eRender" src="img/render-aereo.webp" alt="Render aéreo de UMBRAL: la terminal con dos cruceros, el parque y el frente de Retiro" decoding="async">
+      <div class="e-lat" id="eLat"><img src="img/maqueta-lateral.webp" alt="Maqueta de UMBRAL vista en perspectiva" decoding="async"></div>
+      <canvas class="e-giro" id="eGiro" aria-hidden="true"></canvas>
+      <i class="e-scan" id="eScan"></i>
+    </div>
+    <!-- 4 · las capas que se despliegan -->
+    <i class="gv" id="gvL"></i><i class="gv" id="gvR"></i>
+    <div class="capa" data-i="0"><img src="img/capa-terminal.webp" alt="" decoding="async"><img class="sombra" src="img/sombra-capa.webp" alt="" decoding="async" aria-hidden="true"></div>
+    <div class="capa" data-i="1"><img src="img/capa-pasto.webp" alt="" decoding="async"><img class="sombra" src="img/sombra-capa.webp" alt="" decoding="async" aria-hidden="true"></div>
+    <div class="capa" data-i="2"><img src="img/capa-gastronomia.webp" alt="" decoding="async"><img class="sombra" src="img/sombra-capa.webp" alt="" decoding="async" aria-hidden="true"></div>
+    <div class="capa" data-i="3"><img src="img/capa-sombras.webp" alt="" decoding="async"><img class="sombra" src="img/sombra-capa.webp" alt="" decoding="async" aria-hidden="true"></div>
+    <img class="e-maq" id="eMaq" src="img/maqueta.webp" alt="Maqueta de UMBRAL con todas las capas juntas" decoding="async">
+    <button type="button" class="eco-ver" id="ecoVer" tabindex="-1">Ver detalle<i aria-hidden="true"></i></button>
+    <div class="ctex" data-i="0"><i class="conn"></i><h3 class="t4">4 espacios de conexión</h3><p class="txt">Los cuatro espacios de conexión de UMBRAL son los principales puntos de permanencia del recorrido cultural. La terminal conecta a los turistas con la ciudad; la feria promueve la producción local; la exposición cultural visibiliza el arte argentino y el borde costero invita al encuentro y la permanencia junto al Río de la Plata.</p></div>
+    <div class="ctex" data-i="2"><i class="conn"></i><h3 class="t4">Módulos fijos</h3><p class="txt">Las áreas gastronómicas y las paradas de colectivo se ubican en puntos del parque elegidos según su función.</p></div>
+    <div class="ctex" data-i="3"><i class="conn"></i><h3 class="t4">Módulos distribuidos</h3><p class="txt">Los baños, las áreas de sentado y los módulos de sombra se distribuyen a lo largo del parque y pueden repetirse tantas veces como lo requiera cada sector. En las áreas de sentado, por ejemplo, un módulo curvo funciona como banco individual. Al sumar varios, se pueden formar círculos o curvas en S. Así, una misma pieza permite variar la capacidad y la disposición de los asientos sin perder la coherencia del conjunto.</p></div>
+  </div>
+</section>
+
+<!-- 08 · GALERÍA (scroll horizontal) -->
+<section id="galeria" data-nav="Recorrer UMBRAL" data-stops="0,1">
+  <div class="pin" id="galPin">
+    <div class="fijo">
+      <div class="sup"><p class="num"><b>05</b>Recorrer UMBRAL</p><p class="num cnt" id="galCnt">01 / 10</p></div>
+      <div class="pista" id="pista">
+        <div class="intro"><p class="t2">de umbral<br>a destino<i class="pt"></i></p></div>
+        <figure><div class="caja" style="width:calc(var(--u)*700)"><img src="img/aereo-2.webp" alt="Vista aérea del parque" loading="lazy" decoding="async"></div><figcaption><span class="pq">Vista aérea</span><span class="pq">01</span></figcaption></figure>
+        <figure class="v"><div class="caja" style="width:calc(var(--u)*560)"><img src="img/acceso-1.webp" alt="Acceso a la terminal" loading="lazy" decoding="async"></div><figcaption><span class="pq">Llegada</span><span class="pq">02</span></figcaption></figure>
+        <figure><div class="caja" style="width:calc(var(--u)*690)"><img src="img/terminal-arriba.webp" alt="Cubierta transitable de la terminal" loading="lazy" decoding="async"></div><figcaption><span class="pq">Cubierta transitable</span><span class="pq">03</span></figcaption></figure>
+        <figure class="v"><div class="caja" style="width:calc(var(--u)*520)"><img src="img/feria.webp" alt="Feria argentina bajo los módulos de sombra" loading="lazy" decoding="async"></div><figcaption><span class="pq">Feria Argentina</span><span class="pq">04</span></figcaption></figure>
+        <figure><div class="caja" style="width:calc(var(--u)*690)"><img src="img/anfi-3.webp" alt="Edificio de exposición cultural con gradas" loading="lazy" decoding="async"></div><figcaption><span class="pq">Exposición cultural</span><span class="pq">05</span></figcaption></figure>
+        <figure class="v"><div class="caja" style="width:calc(var(--u)*520)"><img src="img/arbolera.webp" alt="Módulos de sombra con forma de árbol" loading="lazy" decoding="async"></div><figcaption><span class="pq">Módulos de sombra</span><span class="pq">06</span></figcaption></figure>
+        <figure><div class="caja" style="width:calc(var(--u)*690)"><img src="img/cafeteria.webp" alt="Puesto gastronómico" loading="lazy" decoding="async"></div><figcaption><span class="pq">Gastronomía</span><span class="pq">07</span></figcaption></figure>
+        <figure class="v"><div class="caja" style="width:calc(var(--u)*520)"><img src="img/parada.webp" alt="Parada de colectivo" loading="lazy" decoding="async"></div><figcaption><span class="pq">Parada</span><span class="pq">08</span></figcaption></figure>
+        <figure><div class="caja" style="width:calc(var(--u)*690)"><img src="img/borde-2.webp" alt="Gradas hacia el río" loading="lazy" decoding="async"></div><figcaption><span class="pq">Gradas al río</span><span class="pq">09</span></figcaption></figure>
+        <figure class="v"><div class="caja" style="width:calc(var(--u)*600)"><img src="img/borde-1.webp" alt="Borde costero con el crucero amarrado" loading="lazy" decoding="async"></div><figcaption><span class="pq">Borde costero</span><span class="pq">10</span></figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 · DOCUMENTOS -->
+<section id="documentos" data-nav="Documentos" data-stops="0">
+  <p class="num"><b>06</b>Documentos</p>
+  <div class="lay">
+    <div class="cab">
+      <h2 class="t1 rv">documentos<i class="pt"></i></h2>
+      <p class="txt rv" style="--d:.1s">Los archivos del proyecto, para ver en pantalla o descargar.</p>
+    </div>
+    <ul class="docs">
+      <li class="rv">
+        <p class="d-n">Bitácora</p>
+        <p class="d-m">PDF · 72 páginas · 21 MB</p>
+        <div class="d-a">
+          <a class="btn" href="docs/bitacora.pdf" target="_blank" rel="noopener" data-ver="pdf" data-t="Bitácora" data-dl="Bitacora-UMBRAL.pdf">Ver</a>
+          <a class="btn lleno" href="docs/bitacora.pdf" download="Bitacora-UMBRAL.pdf" aria-label="Descargar Bitácora">Descargar<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        </div>
+      </li>
+      <li class="rv" style="--d:0.06s">
+        <p class="d-n">Panel</p>
+        <p class="d-m">PDF · 1 página · 6 MB</p>
+        <div class="d-a">
+          <a class="btn" href="docs/panel.pdf" target="_blank" rel="noopener" data-ver="pdf" data-t="Panel" data-dl="Panel-UMBRAL.pdf">Ver</a>
+          <a class="btn lleno" href="docs/panel.pdf" download="Panel-UMBRAL.pdf" aria-label="Descargar Panel">Descargar<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        </div>
+      </li>
+      <li class="rv" style="--d:0.12s">
+        <p class="d-n">Editorial</p>
+        <p class="d-m">PDF · 13 páginas · 4 MB</p>
+        <div class="d-a">
+          <a class="btn" href="docs/editorial.pdf" target="_blank" rel="noopener" data-ver="pdf" data-t="Editorial" data-dl="Editorial-UMBRAL.pdf">Ver</a>
+          <a class="btn lleno" href="docs/editorial.pdf" download="Editorial-UMBRAL.pdf" aria-label="Descargar Editorial">Descargar<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        </div>
+      </li>
+      <li class="rv" style="--d:0.18s">
+        <p class="d-n">Carrusel de Instagram</p>
+        <p class="d-m">PDF · 11 páginas · 3 MB</p>
+        <div class="d-a">
+          <a class="btn" href="docs/carrusel-instagram.pdf" target="_blank" rel="noopener" data-ver="pdf" data-t="Carrusel de Instagram" data-dl="Carrusel-Instagram-UMBRAL.pdf">Ver</a>
+          <a class="btn lleno" href="docs/carrusel-instagram.pdf" download="Carrusel-Instagram-UMBRAL.pdf" aria-label="Descargar Carrusel de Instagram">Descargar<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        </div>
+      </li>
+      <li class="rv" style="--d:0.24s">
+        <p class="d-n">Video</p>
+        <p class="d-m">MP4 · 1 min 56 s · 18 MB</p>
+        <div class="d-a">
+          <a class="btn" href="docs/video-umbral.mp4" target="_blank" rel="noopener" data-ver="video" data-t="Video" data-dl="Video-UMBRAL.mp4">Ver</a>
+          <a class="btn lleno" href="docs/video-umbral.mp4" download="Video-UMBRAL.mp4" aria-label="Descargar Video">Descargar<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 07 · CIERRE -->
+<section id="cierre" data-nav="Gracias" data-stops="0">
+  <p class="num"><b>07</b>Gracias</p>
+  <div class="centro">
+    <svg viewBox="0 0 1877 443" aria-label="umbral." role="img">
+      <image href="img/borde-2.webp" x="380" y="160" width="340" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#puertas)"/>
+      <use href="#logo-p" fill="#16130F"/>
+    </svg>
+    <p class="lema rv">de umbral a destino</p>
+  </div>
+  <div class="inf">
+    <p><b>Diseñadoras</b>Isabella Abitboul<br>Catalina Bernardini<br>Priscila Duhalde</p>
+    <div class="medio">
+      <p><b>Tesis de grado</b>Licenciatura en Diseño<br>Universidad Torcuato Di Tella</p>
+      <p><b>Ubicación</b>Puerto Nuevo, Retiro<br>Buenos Aires</p>
+      <a class="doc" href="#documentos"><b>Documentos</b>Ver y descargar</a>
+    </div>
+    <a class="volver" href="#puerta" aria-label="Volver al inicio"><b>Volver al inicio</b><svg class="rec" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 5v4h4"/><path d="M4 13a8.1 8.1 0 0 0 15.5 2M20 19v-4h-4"/></svg></a>
+  </div>
+</section>
+
+</main>
+<!-- VISOR · documentos y vídeo (se abre desde la sección Documentos) -->
+<div id="vis" role="dialog" aria-modal="true" aria-label="Visor de documentos" hidden>
+  <div class="det-fondo" data-cerrar-vis></div>
+  <div class="det-panel">
+    <div class="det-top">
+      <p class="vis-t" id="visT"></p>
+      <div class="vis-acc">
+        <a class="btn lleno" id="visDl" href="#" download>Descargar<svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg></a>
+        <button type="button" class="det-x" data-cerrar-vis aria-label="Cerrar"><span>Cerrar</span><i aria-hidden="true"></i></button>
+      </div>
+    </div>
+    <div class="vis-cuerpo" id="visCuerpo"></div>
+  </div>
+</div>
+<!-- DETALLE · módulos distribuidos, módulos fijos y espacios de conexión (se abre desde el sector 04) -->
+<div id="det" role="dialog" aria-modal="true" aria-label="Módulos y espacios de UMBRAL" hidden>
+  <div class="det-fondo" data-cerrar></div>
+  <div class="det-panel">
+    <div class="det-top">
+      <div class="det-tabs" role="tablist" aria-label="Secciones">
+        <button type="button" role="tab" id="tab-distribuidos" data-tab="distribuidos" aria-controls="pane-distribuidos">Módulos distribuidos</button>
+        <button type="button" role="tab" id="tab-fijos" data-tab="fijos" aria-controls="pane-fijos">Módulos fijos</button>
+        <button type="button" role="tab" id="tab-conexion" data-tab="conexion" aria-controls="pane-conexion">Espacios de conexión</button>
+      </div>
+      <button type="button" class="det-x" data-cerrar aria-label="Cerrar"><span>Cerrar</span><i aria-hidden="true"></i></button>
+    </div>
+    <div class="det-cuerpo" id="detCuerpo" tabindex="-1">
+      <div class="det-pane" id="pane-distribuidos" data-pane="distribuidos" role="tabpanel" aria-labelledby="tab-distribuidos">
+<section id="distribuidos" class="bloque">
+  <div class="cab">
+    <h2 class="t1 rv">módulos<br>distribuidos<i class="pt"></i></h2>
+    <p class="txt rv" style="--d:.1s">Los baños, las áreas de sentado y los módulos de sombra se distribuyen a lo largo del parque y pueden repetirse tantas veces como lo requiera cada sector.</p>
+  </div>
+
+  <ol class="indice" style="--n:4">
+    <li class="rv"><a href="#p-bano" data-ir><span class="pq">01</span><p class="t4">Baños</p><p class="pq">Estructura de acero con listones de aluminio símil madera.</p></a></li>
+    <li class="rv" style="--d:.06s"><a href="#p-sentado" data-ir><span class="pq">02</span><p class="t4">Áreas de sentado</p><p class="pq">Un mismo módulo curvo forma bancos en círculo o en S.</p></a></li>
+    <li class="rv" style="--d:.12s"><a href="#p-sombra" data-ir><span class="pq">03</span><p class="t4">Sombras</p><p class="pq">Cubierta de aluminio perforado inspirada en la copa de un árbol.</p></a></li>
+    <li class="rv" style="--d:.18s"><a href="#rotonda" data-ir><span class="pq">04</span><p class="t4">Rotonda del centro</p><p class="pq">El módulo de sombra ampliado a una escala de seis metros.</p></a></li>
+  </ol>
+
+  <div class="pieza" id="p-bano">
+    <div class="papel"><img src="img/boceto-bano.webp" alt="Boceto a mano del módulo de baños" loading="lazy" decoding="async"></div>
+    <div class="caja media rvi"><img src="img/bano.webp" alt="Módulo de baños con piel de listones de aluminio símil madera" loading="lazy" decoding="async"></div>
+    <div class="info"><p class="t4">Baños</p><p class="txt">El módulo combina una estructura de acero con listones de aluminio símil madera. Los listones dan privacidad, permiten la ventilación y requieren poco mantenimiento.</p></div>
+  </div>
+
+  <div class="pieza inv" id="p-sentado">
+    <div class="papel"><img src="img/boceto-sentado.webp" alt="Boceto a mano del banco curvo armado en S" loading="lazy" decoding="async"></div>
+    <div class="caja media rvi"><img src="img/arbolera-personas.webp" alt="Bancos curvos bajo los módulos de sombra, con gente sentada" loading="lazy" decoding="async"></div>
+    <div class="info"><p class="t4">Áreas de sentado</p><p class="txt">Un mismo módulo curvo forma bancos en círculo o en S. El círculo delimita un espacio compartido y la S permite sentarse mirando hacia distintos sectores del parque. Así, una misma pieza permite variar la capacidad y la disposición de los asientos sin perder la coherencia del conjunto.</p></div>
+  </div>
+
+  <div class="pieza" id="p-sombra">
+    <div class="papel"><img src="img/boceto-sombra.webp" alt="Boceto a mano de los módulos de sombra" loading="lazy" decoding="async"></div>
+    <div class="caja media rvi"><img src="img/arbolera.webp" alt="Módulos de sombra con forma de árbol" loading="lazy" decoding="async"></div>
+    <div class="info"><p class="t4">Sombras</p><p class="txt">Una columna de acero sostiene una cubierta de aluminio perforado inspirada en la copa de un árbol. Al agrupar los módulos, la sombra filtrada se extiende sobre los asientos.</p></div>
+  </div>
+</section>
+
+<section id="rotonda" class="bloque olivo">
+  <p class="num">Rotonda del centro</p>
+  <div class="lay">
+    <div class="caja rvi"><img src="img/aereo-2.webp" alt="Vista aérea del parque con la rotonda central" loading="lazy" decoding="async"></div>
+    <div>
+      <h2 class="t2 rv">rotonda<br>del centro<i class="pt"></i></h2>
+      <p class="txt rv" style="--d:.1s;margin-top:1.2em">La rotonda retoma la forma de los módulos de sombra y la amplía a una escala de seis metros. Su cubierta circular, inspirada en la copa de un árbol, marca el centro de la plaza y ofrece un lugar de encuentro bajo la sombra.</p>
+    </div>
+  </div>
+</section>
+
+      </div>
+      <div class="det-pane" id="pane-fijos" data-pane="fijos" role="tabpanel" aria-labelledby="tab-fijos" hidden>
+<section id="fijos" class="bloque blanco">
+  <div class="cab">
+    <h2 class="t1 rv">módulos<br>fijos<i class="pt"></i></h2>
+    <p class="txt rv" style="--d:.1s">Las áreas gastronómicas y las paradas de colectivo se ubican en puntos del parque elegidos según su función.</p>
+  </div>
+  <ol class="indice" style="--n:2">
+    <li class="rv"><a href="#p-gastro" data-ir><span class="pq">01</span><p class="t4">Áreas gastronómicas</p><p class="pq">Puestos agrupados en sectores donde reunirse y quedarse a comer.</p></a></li>
+    <li class="rv" style="--d:.06s"><a href="#p-parada" data-ir><span class="pq">02</span><p class="t4">Paradas de colectivo</p><p class="pq">Sobre las calles, junto a los accesos de ambos extremos.</p></a></li>
+  </ol>
+  <div class="pieza inv" id="p-gastro">
+    <div class="caja media rvi"><img src="img/cafeteria.webp" alt="Puesto gastronómico con mesas semicubiertas" loading="lazy" decoding="async"></div>
+    <div class="papel"><img src="img/boceto-feria.webp" alt="Boceto a mano de un puesto" loading="lazy" decoding="async"></div>
+    <div class="info"><p class="t4">Áreas gastronómicas</p><p class="txt">Los puestos gastronómicos se agrupan en sectores del recorrido donde las personas pueden reunirse y quedarse a comer. Cada puesto combina un sector cubierto de preparación y venta de comida argentina con mesas semicubiertas. Las ranuras del techo filtran la luz y los laterales abiertos permiten que circule el aire.</p></div>
+  </div>
+  <div class="pieza inv" id="p-parada">
+    <div class="papel"><img src="img/boceto-parada.webp" alt="Boceto a mano de la parada de colectivo" loading="lazy" decoding="async"></div>
+    <div class="caja media rvi"><img src="img/parada.webp" alt="Parada de colectivo con cubierta curva, banco corrido y canteros" loading="lazy" decoding="async"></div>
+    <div class="info"><p class="t4">Paradas de colectivo</p><p class="txt">Las paradas se ubican sobre las calles, junto a los accesos de ambos extremos, para que quienes llegan en colectivo puedan bajar cerca de su destino. La cubierta curva, el banco corrido y los canteros retoman el diseño del paseo.</p></div>
+  </div>
+</section>
+
+      </div>
+      <div class="det-pane" id="pane-conexion" data-pane="conexion" role="tabpanel" aria-labelledby="tab-conexion" hidden>
+<section id="conexion">
+  <div class="cab">
+    <h2 class="t1 rv">espacios<br>de conexión<i class="pt"></i></h2>
+    <p class="txt rv" style="--d:.1s">Los cuatro espacios de conexión de UMBRAL son los principales puntos de permanencia del recorrido cultural.</p>
+  </div>
+  <ol>
+    <li class="rv"><a href="#p-terminal" data-ir><span class="pq">01</span><p class="t4">Terminal</p><p class="pq">Recibe a quienes desembarcan y los acerca a Buenos Aires a través del parque.</p></a></li>
+    <li class="rv" style="--d:.06s"><a href="#p-feria" data-ir><span class="pq">02</span><p class="t4">Feria</p><p class="pq">Los productores locales exhiben y venden sus productos a turistas y vecinos.</p></a></li>
+    <li class="rv" style="--d:.12s"><a href="#p-expo" data-ir><span class="pq">03</span><p class="t4">Exposición cultural</p><p class="pq">Artistas argentinos comparten su obra con ambos públicos.</p></a></li>
+    <li class="rv" style="--d:.18s"><a href="#p-borde" data-ir><span class="pq">04</span><p class="t4">Borde costero</p><p class="pq">Las gradas acercan la ciudad al Río de la Plata.</p></a></li>
+  </ol>
+</section>
+
+<div class="port" id="p-terminal"><img src="img/acceso-1.webp" alt="Acceso a la terminal: la cubierta verde baja hasta el suelo frente al crucero" loading="lazy" decoding="async"><div class="tarj"><p class="num"><b>01</b>Espacio de conexión</p><p class="nombre">terminal<i class="pt"></i></p><p class="txt">La terminal bordea el parque y marca el inicio del recorrido.</p></div></div>
+<section class="esp oscuro" id="e-terminal">
+  <div class="banda"><img src="img/boceto-terminal.webp" alt="Boceto a mano de la terminal" loading="lazy" decoding="async"></div>
+  <div class="lay">
+    <div>
+      <p class="t3 rv">El suelo se eleva hasta formar una cubierta transitable, donde las áreas verdes y los espacios de permanencia del parque se prolongan sobre el edificio.</p>
+      <p class="txt rv" style="--d:.1s;margin-top:1.4em">Allí, quienes desembarcan y quienes viven en la ciudad comparten un lugar para sentarse frente al Río de la Plata antes de seguir hacia la feria y los espacios de exposición.</p>
+    </div>
+    <div>
+      <div class="caja rvi"><img src="img/terminal-arriba.webp" alt="Rampa que sube a la cubierta transitable de la terminal" loading="lazy" decoding="async"></div>
+      <div class="caja rvi"><img src="img/acceso-2.webp" alt="Llegada peatonal a la terminal entre canteros" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+</section>
+
+<div class="port" id="p-feria"><img src="img/feria.webp" alt="Puestos de la feria bajo los módulos de sombra" loading="lazy" decoding="async"><div class="tarj"><p class="num"><b>02</b>Espacio de conexión</p><p class="nombre">feria<i class="pt"></i></p><p class="txt">Los productores locales pueden exhibir y vender sus productos a turistas y vecinos.</p></div></div>
+<section class="esp" id="e-feria">
+  <div class="lay">
+    <div>
+      <p class="t3 rv">Los puestos se agrupan para que sus frentes de exhibición acompañen todo el recorrido de la feria.</p>
+      <p class="txt rv" style="--d:.1s;margin-top:1.4em">En el centro, los módulos curvos forman una ronda que expone productos argentinos en sus 360°. Quien la rodea tiene siempre la mercadería a la vista, mientras el interior queda reservado a los vendedores.</p>
+      <p class="txt rv" style="--d:.15s">La estructura es fija y permite que distintos productores se alternen durante el año.</p>
+    </div>
+  </div>
+</section>
+
+<div class="port" id="p-expo"><img src="img/anfi-3.webp" alt="Edificio topográfico con cubierta verde, gradas y el crucero de fondo" loading="lazy" decoding="async"><div class="tarj"><p class="num"><b>03</b>Espacio de conexión</p><p class="nombre">expo<br>cultural<i class="pt"></i></p><p class="txt">Abre un espacio para que artistas argentinos compartan su obra con turistas y vecinos.</p></div></div>
+<section class="esp salvia" id="e-expo">
+  <div class="lay">
+    <div>
+      <p class="t3 rv">El terreno se eleva hasta formar una cubierta verde que reúne dos espacios culturales.</p>
+      <p class="txt rv" style="--d:.1s;margin-top:1.4em">Al aire libre, las gradas aprovechan el desnivel para sentarse frente al escenario, mientras una rampa lateral da continuidad al recorrido.</p>
+      <p class="txt rv" style="--d:.15s">Detrás del escenario, el salón cubierto permite realizar muestras de arte y actividades que requieren resguardo.</p>
+    </div>
+  </div>
+</section>
+
+<div class="port" id="p-borde"><img src="img/borde-1.webp" alt="Borde costero: gradas que descienden hacia el río, con el crucero amarrado" loading="lazy" decoding="async"><div class="tarj"><p class="num"><b>04</b>Espacio de conexión</p><p class="nombre">borde<br>costero<i class="pt"></i></p><p class="txt">El recorrido culmina en el borde costero.</p></div></div>
+<section class="esp" id="e-borde" style="background:var(--cielo)">
+  <div class="lay">
+    <div class="caja rvi"><img src="img/borde-2.webp" alt="Gradas escalonadas con árboles frente al río" loading="lazy" decoding="async"></div>
+    <div>
+      <p class="t3 rv">El recorrido que vincula la ciudad y el puerto culmina en una pieza de gran masa que desciende en escalones hacia el Río de la Plata.</p>
+      <p class="txt rv" style="--d:.1s;margin-top:1.4em">Cada nivel permite acercarse un poco más al agua y funciona a la vez como grada para sentarse frente a ella. Así, el río ocupa un lugar central en la experiencia del parque y se convierte en el destino del paseo.</p>
+    </div>
+  </div>
+</section>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
