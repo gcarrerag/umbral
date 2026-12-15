@@ -119,7 +119,7 @@ const propMod = reg($("#propuesta"), y => {
   lit = k;
 });
 
-/* 03 · problemática: aparecen los puntos, después se trazan las líneas */
+/* 02 · problemática: aparecen los puntos, después se trazan las líneas */
 const prob = $("#problema"), pcs = $$("#problema .pc"), lcs = $$("#problema .lc");
 const probMod = reg(prob, y => {
   const q = U01((y - probMod.t) / (probMod.h - vh));
@@ -128,7 +128,7 @@ const probMod = reg(prob, y => {
   prob.classList.toggle("fase2", q > .6);
 });
 
-/* 02 · contexto: vídeo a todo el ancho que se mueve con la página (como un vídeo de portada).
+/* 03 · contexto: vídeo a todo el ancho que se mueve con la página (como un vídeo de portada).
    Los dos textos quedan fijos en pantalla (CSS sticky). Si video/contexto.mp4 no existe, se usa el mapa animado. */
 const ctxV = $("#ctxVideo");
 let vidOK = false, vidVisible = false;
@@ -559,6 +559,14 @@ addEventListener("load", remedir);
 if (document.fonts) document.fonts.ready.then(remedir);
 if ("ResizeObserver" in window) new ResizeObserver(() => { const h = document.body.offsetHeight; if (Math.abs(h - lastH) > 1) { lastH = h; remedir(); } }).observe(document.body);
 try { history.scrollRestoration = "manual"; } catch (e) {}
+/* se abre siempre en la portada: si el navegador, el visor o un enlace con # intentan dejarla en otra posición, se corrige hasta que la persona toque algo */
+if (location.hash) { try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} }
+let tocado = false;
+["wheel", "touchstart", "pointerdown", "keydown"].forEach(ev => addEventListener(ev, () => { tocado = true; }, { passive: true, once: true, capture: true }));
+const aLaPortada = () => { if (!tocado && scrollY > 0) { scrollTo(0, 0); Y = 0; pedir(); } };
+addEventListener("pageshow", aLaPortada);
+addEventListener("load", () => { aLaPortada(); setTimeout(aLaPortada, 300); setTimeout(aLaPortada, 1200); });
+if (document.fonts) document.fonts.ready.then(aLaPortada);
 scrollTo(0, 0);
 medir();
 })();

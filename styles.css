@@ -117,7 +117,7 @@ section{position:relative}
 #propuesta .pie .a{padding-left:var(--m);font-family:var(--tit);font-size:max(17px,calc(var(--u)*22));letter-spacing:-.01em}
 #propuesta .pie .b{padding-left:var(--m);padding-right:var(--m);max-width:max(calc(var(--u)*640),360px)}
 
-/* 02 · contexto portuario */
+/* 03 · contexto portuario */
 #contexto{background:#F1EEE8}
 #contexto .mapaF{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 #contexto .lienzo{position:absolute;left:0;top:50%;width:100%;aspect-ratio:2160/1840;margin-top:calc(-100vw * 1840 / 2160 / 2);transition:transform 1.8s var(--ez2)}
@@ -140,7 +140,7 @@ section{position:relative}
 #contexto .tarjeta .t2{font-size:max(28px,calc(var(--u)*44));margin-bottom:calc(var(--u)*22)}
 #contexto .tarjeta .t4{margin-bottom:calc(var(--u)*14)}
 
-/* 03 · problemática */
+/* 02 · problemática */
 #problema{height:240vh;background:var(--tierra);color:var(--crema)}
 #problema .num{position:absolute;left:var(--m);top:calc(var(--u)*34)}
 #problema .enun{position:absolute;left:var(--m);top:calc(var(--u)*110);width:min(calc(var(--u)*900),calc(100% - var(--m)*2))}
@@ -193,7 +193,7 @@ section{position:relative}
 .ctex .txt{font-size:calc(max(13.5px,calc(var(--u)*15))*var(--f));line-height:1.45;max-width:none}
 .ctex .conn{position:absolute;top:.62em;height:0;border-top:2px dotted rgba(22,19,15,.55)}
 
-/* 02 · vídeo a todo el ancho que se mueve con la página; dos textos fijos en pantalla */
+/* 03 · vídeo a todo el ancho que se mueve con la página; dos textos fijos en pantalla */
 .ctx-marco,.ctx-fijos{display:none}
 .ctx-video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
 #contexto.con-video .mapaF{position:relative;top:auto;height:auto;overflow:visible;background:none;display:flow-root}
